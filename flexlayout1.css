@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main {
+    width: 100%;
+    height: 100vh;
+    /* padding: 20px; */
+    background-color: lightblue;
+    border: 1px solid black;
+    display: flex;
+    justify-content: space-around;
+}
+
+.common {
+    background-color: yellow;
+    /* border: 1px solid black; */
+}
+
+.left {
+    width: 90%;
+    height: 100%;
+    margin-top: 10px;
+    /* background-color: blue; */
+    /* border: 1px solid black; */
+}
+
+.right {
+    width: 10%;
+    height: 95%;
+    margin-right: 20px;
+    margin-top: 22px;
+}
+
+.first {
+    height: 33%;
+    display: flex;
+    justify-content: space-around;
+    /* background-color: rgb(0, 255, 34); */
+}
+
+.image1 {
+    width: 60%;
+    height: 90%;
+    margin-top: 8px;
+    margin-left: 15px;
+}
+
+.top-mid {
+    width: 36%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    /* background-color: rgb(165, 116, 42); */
+    /* border: 1px solid black; */
+}
+
+.image2 {
+    width: 95%;
+    height: 50%;
+    margin-left: 8px;
+}
+
+.image3 {
+    width: 95%;
+    height: 30%;
+    margin-left: 8px;
+}
+
+.second {
+    width: 100%;
+    height: 33%;
+    display: flex;
+    justify-content: space-around;
+    /* background-color: rgb(165, 42, 104); */
+    /* border: 1px solid black; */
+}
+
+.image4 {
+    width: 30%;
+    height: 90%;
+    /* margin-left: 3px; */
+}
+
+.image5 {
+    width: 63%;
+    height: 90%;
+    /* margin-right: 50px; */
+}
+
+.third {
+    width: 100%;
+    height: 34%;
+    display: flex;
+    justify-content: space-around;
+    /* background-color: rgb(46, 165, 42); */
+    /* border: 1px solid black; */
+
+}
+
+.image6 {
+    width: 30%;
+    height: 90%;
+}
+
+.image8 {
+    width: 30%;
+    height: 90%;
+}
+
+.image9 {
+    width: 30%;
+    height: 90%;
+    /* margin-right: 50px; */
+}
